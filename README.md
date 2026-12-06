@@ -3,7 +3,7 @@
 
 <img src="assets/logo.svg" width="260" alt="pomo." />
 
-**Focus better. Rest smarter.**
+**Healthier screen habits.**
 
 A lightweight native macOS companion for healthier screen habits.
 
