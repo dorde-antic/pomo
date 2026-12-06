@@ -1,0 +1,31 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="320" height="110"
+     viewBox="0 0 320 110"
+     role="img" aria-label="pomo.">
+
+  <style>
+    .wordmark {
+      fill: #24292f;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .wordmark {
+        fill: #f0f6fc;
+      }
+    }
+  </style>
+
+  <text
+    class="wordmark"
+    x="150"
+    y="77"
+    text-anchor="middle"
+    font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif"
+    font-size="86"
+    font-weight="750"
+    letter-spacing="-5">pomo</text>
+
+  <circle cx="275" cy="69" r="9" fill="#F06455"/>
+
+</svg>
